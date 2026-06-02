@@ -1,5 +1,5 @@
 import React from "react";
-import "./styles.css";
+import "./style.css";
 import Scene from "./components/Scene.jsx";
 import Hud from "./components/Hud.jsx";
 import { profile, experience, achievements } from "./data.js";
